@@ -1,0 +1,8 @@
+[
+{"frame_id":1,"timestamp":"2026-01-15T11:58:00","zone":"main_gate","altitude_m":40,"battery_pct":92,"description":"Blue Ford F150 pickup entering through the main gate."},
+{"frame_id":2,"timestamp":"2026-01-15T12:00:00","zone":"garage","altitude_m":40,"battery_pct":90,"description":"Blue Ford F150 pickup parked at the garage."},
+{"frame_id":3,"timestamp":"2026-01-15T17:30:00","zone":"main_gate","altitude_m":45,"battery_pct":71,"description":"Blue pickup truck leaving through the main gate."},
+{"frame_id":4,"timestamp":"2026-01-15T23:58:00","zone":"main_gate","altitude_m":35,"battery_pct":48,"description":"Person in dark clothing standing near the main gate. No vehicles visible."},
+{"frame_id":5,"timestamp":"2026-01-16T00:01:00","zone":"main_gate","altitude_m":35,"battery_pct":44,"description":"Person in dark clothing still standing at the main gate."},
+{"frame_id":6,"timestamp":"2026-01-16T00:05:00","zone":"main_gate","altitude_m":35,"battery_pct":18,"description":"Person in dark clothing walking along the fence."}
+]
